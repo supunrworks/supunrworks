@@ -3,9 +3,10 @@
 
 ## 🚀 What I'm passionate about
 
-* 🌐 Full-Stack Web Development
-* 🎨 UI/UX Design
-* 🤖 AI & Emerging Technologies
+* 🌐 Full-Stack Development
+* 🎨 Product Design
+* ✨ AI Workflows & Automations
+* 🤖 Agentic Engineering
   
 ## 🛠️ Languages & Tools
 
@@ -18,7 +19,7 @@
 ###  Backend
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
   
-###  Database
+###  Databases
   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase" />
 
 ### Tools
