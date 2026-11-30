@@ -19,8 +19,8 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
   
 ###  Database
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase" />
 
 ### Tools
-  <img src="https://skillicons.dev/icons?i=figma,docker,vercel,githubactions,prisma" />
+  <img src="https://skillicons.dev/icons?i=figma,docker,vercel,prisma,postman,githubactions" />
   
