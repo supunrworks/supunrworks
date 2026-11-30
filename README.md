@@ -1,14 +1,14 @@
 # Hi👋 I'm Supun Rashmika 
-## 🧑‍💻 **`Software Engineering Student & a Designer`**
+## **`Software Engineering Student & a Designer`**
 
-## 🚀 What I'm passionate about
+## What I'm passionate about
 
 * 🌐 Full-Stack Development
 * 🎨 Product Design
 * ✨ AI Workflows & Automations
 * 🤖 Agentic Engineering
   
-## 🛠️ Languages & Tools
+## Languages & Tools
 
 ###  Programming Languages
   <img src="https://skillicons.dev/icons?i=python,js,ts,java" />
