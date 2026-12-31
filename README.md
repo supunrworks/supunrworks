@@ -50,7 +50,10 @@
 ![Postman](https://img.shields.io/badge/Postman-0B1220?style=flat&logo=postman&logoColor=FF6C37)
 ![Prisma](https://img.shields.io/badge/Prisma-0B1220?style=flat&logo=prisma&logoColor=FFFFFF)
 ![Firebase](https://img.shields.io/badge/Firebase-0B1220?style=flat&logo=firebase&logoColor=FFCA28)
+
 ![LangChain](https://img.shields.io/badge/LangChain-0B1220?style=flat&logo=langchain&logoColor=1C3C3C)
+![LangGraph](https://img.shields.io/badge/LangGraph-0B1220?style=flat&logo=langgraph&logoColor=1C3C3C)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0B1220?style=flat&logo=huggingface&logoColor=FFD21E)
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0B1220?style=flat&logo=microsoftazure&logoColor=0078D4)
 ![AWS](https://img.shields.io/badge/AWS-0B1220?style=flat&logo=amazonwebservices&logoColor=FF9900)
 ![Docker](https://img.shields.io/badge/Docker-0B1220?style=flat&logo=docker&logoColor=2496ED)
