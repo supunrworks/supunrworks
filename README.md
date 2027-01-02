@@ -1,4 +1,4 @@
-# Hi👋 I'm Supun Rashmika 
+# Hi, I'm Supun Rashmika 
 ## **`Software Engineering Student & a Designer`**
 
 ## What I'm passionate about
@@ -9,8 +9,6 @@
 * Agentic Engineering
   
 ## Languages & Tools
-
-## Technology
 
 **Languages**
 
